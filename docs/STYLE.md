@@ -1,0 +1,11 @@
+# Approved perfume-reel look (Keyur, Dec 2026)
+- Light screens only. Each chapter's background = light pastel of that bottle's colour (`C[].bg`); hook, cabinet and outro stay cream. Never a dark screen.
+- Hook never static: letter-rise headline, highlighter sweep, gleam, bottle cascade + idle float, slow push-in. Long brand names go on two lines.
+- Clock ring behind the chapter bottle: ticks, running dot and a thin needle hand with a sharp tip and square tail; no Roman numerals.
+- Verdict printed on the podium face: line-icon medallion + kicker + bold word + serif rest, colour follows the meaning; the minus point (DHYAN DE) flips the same label.
+- Smells-like = original bottle on a small round plinth + "≈ SMELLS LIKE" + maker + serif name. Women perfumes without one get the FOR HER card.
+- Notes = one row of photo chips, each landing on its spoken word. BEST FOR = small still-life prop cut-outs on the right.
+- Price pill always "~₹" with footnote "*online price, <date> · seller ke hisaab se badalta hai". No lasting claims, no similarity %.
+- End: FINAL VERDICT 2x2, COMMENT ME LIKHO LINK with typing bar, DM chip, follow-profile card (Follow -> Following tap + hearts).
+- Sound: music-led, music 16 dB under VO, at most ~15 soft SFX cues (sfx-kit), master -14 LUFS, true peak <= -1 dBTP.
+- Deliver only the Instagram file (30fps, ~8 Mbps, level 4.1) + cover + the engine folder.

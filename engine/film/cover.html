@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'IT8';src:url(fonts/intertight-800.woff2)}
+@font-face{font-family:'ISI';src:url(fonts/instrument-i.woff2)}
+@font-face{font-family:'IN6';src:url(fonts/inter-600.woff2)}
+html,body{margin:0}
+#c{position:relative;width:1080px;height:1920px;overflow:hidden;background:radial-gradient(120% 80% at 50% 40%,#FBF9F5 0%,#F2EEE7 60%,#E7E1D7 100%)}
+.glow{position:absolute;left:40px;top:820px;width:1000px;height:820px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,224,122,.5),rgba(255,255,255,0));filter:blur(30px)}
+.k1{position:absolute;left:0;width:1080px;top:190px;text-align:center;font-family:'IN6';font-size:40px;letter-spacing:16px;color:#6E675E}
+.t{position:absolute;left:0;width:1080px;top:310px;text-align:center;font-family:'IT8';font-size:260px;line-height:1;letter-spacing:-0.045em;color:#1B1D22;white-space:nowrap}
+.t .hl{padding:0 22px;background:linear-gradient(180deg,transparent 58%,#FFE07A 58%,#FFE07A 92%,transparent 92%)}
+.t2{position:absolute;left:0;width:1080px;top:795px;text-align:center;font-family:'ISI';font-size:118px;line-height:1;color:#A9792B;white-space:nowrap}
+.t2 i{font-style:normal;color:#9B9184;font-size:.7em;margin:0 18px}
+.t2 .r{color:#B8262C}
+.k3{position:absolute;left:0;width:1080px;top:930px;text-align:center;font-family:'IT8';font-size:50px;letter-spacing:-0.02em;color:#1B1D22}
+.k3 span{display:inline-block;padding:10px 26px;border-radius:40px;background:#1B1D22;color:#fff}
+.k3 b{font-weight:normal;color:#FFE07A}
+.b{position:absolute;transform-origin:50% 100%}
+.b img{display:block;width:100%;height:100%}
+.sh{position:absolute;border-radius:50%;background:radial-gradient(closest-side,rgba(60,40,20,.35),rgba(60,40,20,0))}
+.plinth{position:absolute;left:90px;top:1560px;width:900px;height:220px}
+.ptop{position:absolute;left:0;top:0;width:900px;height:90px;border-radius:50%;background:linear-gradient(180deg,#FFFFFF,#ECE7DF)}
+.pface{position:absolute;left:0;top:45px;width:900px;height:160px;background:linear-gradient(90deg,#E4DDD2 0%,#F3EFE8 35%,#EFEAE2 65%,#DDD5C9 100%);border-radius:0 0 450px 450px / 0 0 45px 45px;box-shadow:0 40px 60px -24px rgba(60,45,30,.3)}
+.sub{position:absolute;left:0;width:1080px;top:1800px;text-align:center;font-family:'IN6';font-size:26px;letter-spacing:6px;color:#3E3830}
+.t3{top:560px;font-size:150px}
+</style></head><body><div id="c">
+<div class="glow"></div>
+<div class="k1">MASTER GUIDE</div>
+<div class="t" style="top:240px;font-size:200px">FRENCH</div><div class="t" style="top:430px;font-size:200px"><span class="hl">AVENUE</span></div>
+<div class="t t3" style="top:645px;font-size:120px"><span class="hl">TOP <span style="color:#B8262C">7</span> PERFUMES</span></div>
+<div class="t2"><span style="color:#2E8F7A">fresh</span> <i>·</i> <span style="color:#B5652A">meethe</span> <i>·</i> <span style="color:#A8392A">bold</span></div>
+<div class="k3"><span><b>15</b> ME SE · KAUNSA LEIN?</span></div>
+<div class="plinth"><div class="pface"></div><div class="ptop"></div></div>
+<div class="sub">GALAT WALA MAT LENA</div>
+</div>
+<script>
+const B={b1:[462,866],b2:[428,1332],b3:[705,1726],b4:[532,779],b5:[762,1134],b6:[393,882],b7:[512,1399]};
+const c=document.getElementById('c');
+const place=(n,x,base,h,z,o)=>{const [w0,h0]=B[n];const sc=Math.min(h/h0,(h*0.7)/w0);const w=w0*sc,hh=h0*sc;
+  const s=document.createElement('div');s.className='sh';Object.assign(s.style,{left:(x-w*.55)+'px',top:(base-18)+'px',width:(w*1.1)+'px',height:'36px',zIndex:z});c.appendChild(s);
+  const e=document.createElement('div');e.className='b';e.innerHTML=`<img src="img/${n}.png">`;Object.assign(e.style,{left:(x-w/2)+'px',top:(base-hh)+'px',width:w+'px',height:hh+'px',zIndex:z,filter:o||''});c.appendChild(e);};
+[['b2',150],['b4',360],['b5',720],['b7',930]].forEach(([n,x])=>place(n,x,1340,225,1,'saturate(.9) brightness(.97)'));
+const sh=document.createElement('div');Object.assign(sh.style,{position:'absolute',left:'40px',top:'1338px',width:'1000px',height:'20px',borderRadius:'4px',background:'linear-gradient(180deg,#FFFFFF,#E3DDD3)',boxShadow:'0 22px 30px -16px rgba(60,45,30,.35)'});c.appendChild(sh);
+[['b1',230,400],['b6',850,420],['b3',540,500]].forEach(([n,x,h])=>place(n,x,1640,h,3));
+document.fonts.ready.then(()=>{document.querySelectorAll('.t').forEach(t=>{const f=parseFloat(getComputedStyle(t).fontSize);const r=document.createRange();r.selectNodeContents(t);const w=r.getBoundingClientRect().width;if(w>1000)t.style.fontSize=(f*1000/w)+'px';});window.ready=true});
+</script></body></html>

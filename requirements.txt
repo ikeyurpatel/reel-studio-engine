@@ -1,0 +1,10 @@
+# Python 3.12 venv (Keyur's: ~/VideoTools/venv)
+playwright        # then: python -m playwright install chromium
+faster-whisper    # Hindi/Hinglish word timestamps (model "medium")
+rembg             # bottle/note cut-outs (session "isnet-general-use")
+numpy
+scipy
+pillow
+soundfile
+pyloudnorm
+# Also needed on PATH: ffmpeg + ffprobe (static build 9.x)

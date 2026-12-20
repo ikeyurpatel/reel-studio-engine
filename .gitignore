@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+# source-only whitelist: never commit media
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.png
+*.jpg
+*.jpeg
+*.webp
+engine/out/
+engine/qa/
+engine/audio/
+engine/assets/
+engine/film/img/
+.env
